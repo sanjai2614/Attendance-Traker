@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Attendance Tracker</h1>
+
+    <div class="card input-card">
+        <input type="date" id="date" readonly>
+        <input type="time" id="startTime">
+        <input type="time" id="endTime">
+        <button onclick="saveDate()">Save</button>
+        <p id="result"></p>
+    </div>
+
+    <div class="stats">
+        <div class="stat-box">
+            <h3 id="totalDays">0</h3>
+            <p>Total Days</p>
+        </div>
+        <div class="stat-box">
+            <h3 id="totalHours">0</h3>
+            <p>Total Hours</p>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Calendar</h2>
+        <div id="calendar"></div>
+    </div>
+
+    <div class="card">
+        <h2>Analytics</h2>
+        <canvas id="myChart"></canvas>
+    </div>
+
+</div>
+
+</body>
+</html>
